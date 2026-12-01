@@ -20,7 +20,7 @@ This project provides an interactive **Techno-Economic & Fuel-Mix Optimization E
 
 ## Dashboard Preview
 
-![Dashboard Preview](assets/dashboard.png)
+![Dashboard Preview](dashboard.png)
 
 *(Add a screenshot of the running Streamlit app to `assets/dashboard.png` to display it here.)*
 
