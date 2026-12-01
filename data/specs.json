@@ -1,0 +1,36 @@
+{
+  "generator": "Caterpillar C15 (500 kVA / 400 ekW Prime, 50 Hz)",
+  "rated_power_kw": 400,
+  "diesel_consumption_l_per_hr": {
+    "25": 34.6,
+    "50": 61.1,
+    "75": 85.6,
+    "100": 108.8
+  },
+  "dual_fuel_substitution": {
+    "max_gas_ratio": 0.70,
+    "min_pilot_diesel_ratio": 0.30
+  },
+  "fuel_prices_bdt": {
+    "diesel_per_liter": 135.0,
+    "lpg_per_kg": 171.68,
+    "natural_gas_per_m3": 42.0
+  },
+  "calorific_value_kwh": {
+    "diesel_per_liter": 10.0,
+    "natural_gas_per_m3": 10.0,
+    "lpg_per_kg": 12.8
+  },
+  "co2_emission_kg": {
+    "diesel_per_liter": 2.68,
+    "natural_gas_per_m3": 1.95,
+    "lpg_per_kg": 3.0
+  },
+  "financial": {
+    "conversion_kit_capex_bdt": 2000000,
+    "om_cost_bdt_per_kwh": 1.8,
+    "project_lifetime_years": 10,
+    "discount_rate": 0.10,
+    "operating_days_per_year": 300
+  }
+}
