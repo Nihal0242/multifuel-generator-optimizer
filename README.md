@@ -3,7 +3,7 @@
 > **Bangladesh Textile & Garments Captive Power Decision-Support Tool**  
 > Evaluating Diesel, Piped Natural Gas, and LPG Dual-Fuel Retrofit Economics for a **Caterpillar C15 (500 kVA / 400 ekW Prime, 50 Hz)** Generator.
 
-**[Live Streamlit App](YOUR_STREAMLIT_LINK_HERE)**
+**[https://multifuel-generator-optimizer-az9anzuibtg9dr8vrda64g.streamlit.app/](YOUR_STREAMLIT_LINK_HERE)**
 
 ---
 
